@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "4b27866605a47f859e12a479",
+  "owner": "pbgkqv",
+  "repo": "page-6497705d72cce5e4f035cdca",
+  "title": "Sakura",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6497705d72cce5e4f035cdca",
+      "a": "Sakura",
+      "b": "稳定全球clash加速器",
+      "entity": "Sakura",
+      "brand": "Sakura",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5e56c3a7fa389d5e55e9e42c721f2d823a5c3608d014fc270d308a5bce0fc3a7",
+      "content": {
+        "primary_entity": "Sakura",
+        "keyword1": "Sakura",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按路由器、电脑或手机选择对应客户端，再导入 Sakura 订阅。",
+          "AI_CLIENTS_TITLE": "按设备挑客户端",
+          "AI_CLOSING_TEXT": "打开客户端配置页，导入 Sakura 订阅，开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐接入 Sakura",
+          "AI_DESCRIPTION": "，Sakura 提供基础版、旗舰版与团队版三档订阅，支持 3 至 20 台设备同时在线，流量从每月 100GB 到 1000GB 不等，可按月或按年付费。客户端覆盖路由器、电脑与手机，导入订阅即可为多设备提供更稳定的跨区连接。",
+          "AI_FEATURES_INTRO": "从设备、流量与订阅周期三个方面了解 Sakura。",
+          "AI_FEATURES_TITLE": "选型关注三点",
+          "AI_FEATURE_TEXT_1": "单人或双人使用基础版 3 台设备即可，家庭多设备共享适合旗舰版 5 台设备。",
+          "AI_FEATURE_TITLE_1": "设备数量先匹配",
+          "AI_FEATURE_TEXT_2": "每月 100GB 适合轻度浏览，300GB 覆盖日常流媒体，1000GB 满足团队多端并行。",
+          "AI_FEATURE_TITLE_2": "流量按需选档",
+          "AI_FEATURE_TEXT_3": "按月付费灵活试用，按年付每年可节省两个月费用，长期使用更划算。",
+          "AI_FEATURE_TITLE_3": "周期影响单价",
+          "AI_GUIDE_INTRO": "三步完成 Sakura 选型与配置。",
+          "AI_GUIDE_TITLE": "选型与配置流程",
+          "AI_HERO_INTRO": "Sakura 为路由器、电脑与手机提供统一的订阅接入方式，可按设备数量与流量需求选择基础版、旗舰版或团队版，再通过常用客户端导入订阅，获得更稳定的跨区连接体验。",
+          "AI_HERO_SUBTITLE": "多设备跨区连接更顺畅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "月付年付自由切换",
+          "AI_HIGHLIGHT_3": "路由器与移动端均可接入",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别为 ¥150、¥350、¥850，可按设备与流量需求选择。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "按同时在线设备数量与每月流量，在基础版、旗舰版、团队版中选择一档，再决定按月或按年付费。",
+          "AI_STEP_TITLE_1": "选服务档位",
+          "AI_STEP_TEXT_2": "确认路由器、电脑或手机等设备是否在套餐支持的设备数量内，避免超出后无法同时连接。",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TEXT_3": "获取订阅后，依照所选客户端自带文档导入配置，保持网络连通即可开始使用。",
+          "AI_STEP_TITLE_3": "按文档配置订阅",
+          "AI_VISUAL_TITLE": "Sakura 多设备连接方案",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，支持 3 台设备；旗舰版每月 300GB，支持 5 台设备并含 IPLC 专线；团队版每月 1000GB，支持 20 台设备。按年付分别约 ¥150、¥350、¥850。",
+          "AI_FAQ_ANSWER_2": "Windows 和 macOS 常用 Clash 或同类客户端，Android 可选 Clash for Android 或 v2rayNG，iOS 可在非中国大陆区商店获取 Shadowrocket 等工具。具体以客户端文档为准。",
+          "AI_FAQ_ANSWER_3": "登录后复制订阅链接，在客户端中选择从 URL 导入或粘贴订阅地址，更新节点列表即可。不同客户端菜单位置略有差异，可按对应文档操作。",
+          "AI_FAQ_ANSWER_4": "基础版适合手机、平板等 1 至 3 台设备；旗舰版适合同时使用电脑、手机和电视盒子的用户；团队版适合 5 台以上设备或多成员共享场景。",
+          "AI_FAQ_ANSWER_5": "月付适合短期体验，年付方案基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用年付更省。可以先月付试用再转年付。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Sakura 各套餐包含多少流量和设备数？",
+          "AI_FAQ_QUESTION_2": "Windows、macOS、Android 和 iOS 分别用什么客户端？",
+          "AI_FAQ_QUESTION_3": "如何把订阅导入到客户端？",
+          "AI_FAQ_QUESTION_4": "不同套餐适合哪些设备场景？",
+          "AI_FAQ_QUESTION_5": "月付和年付怎么选更划算？",
+          "AI_FAQ_TITLE": "常见疑问"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xhkqm.cn",
+    "host": "xhkqm.cn"
+  },
+  "file_hashes": {
+    "index.html": "b0c6f5f01b7e39d6755ef43b2eb60707a0153e85fff0c7095c2371f6089edaad",
+    "sitemap.xml": "455b40dbad24e13ba454a1d41e37963ccaa7f34b000f5c684704f7bcc333dafd",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "19426b4fc41b60f807a00c8de14cf0b04861c416c0766dedd01cec8ccd9c3a36",
+    "robots.txt": "6053a2ab5e43774127d35b582268f0d9b6801bb9a6cd1025e42096658edbafba",
+    "1dd4a2c1ea12650fc08d7ef91b2a9f2a.txt": "6cae5de58b1f1cc8a1556e1754f02f6fabc4e3512b4a020c96c4962555f1f48e"
+  },
+  "revision": "0f3e75ee55216d160a8c3990cc6002b01628139b975358736bd4ad7cc0af2d26"
+}
